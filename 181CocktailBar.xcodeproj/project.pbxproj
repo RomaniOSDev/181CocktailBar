@@ -3,29 +3,127 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 70;
+	objectVersion = 60;
 	objects = {
+
+/* Begin PBXBuildFile section */
+		3032929C2FE1C37100696F7B /* AppBackup.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303292502FE1C37100696F7B /* AppBackup.swift */; };
+		3032929D2FE1C37100696F7B /* CocktailCollection.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303292512FE1C37100696F7B /* CocktailCollection.swift */; };
+		3032929E2FE1C37100696F7B /* CocktailModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303292522FE1C37100696F7B /* CocktailModel.swift */; };
+		3032929F2FE1C37100696F7B /* CocktailTag.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303292532FE1C37100696F7B /* CocktailTag.swift */; };
+		303292A02FE1C37100696F7B /* InstructionStep.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303292542FE1C37100696F7B /* InstructionStep.swift */; };
+		303292A12FE1C37100696F7B /* RecipeTemplate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303292552FE1C37100696F7B /* RecipeTemplate.swift */; };
+		303292A22FE1C37100696F7B /* CocktailStorageService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303292572FE1C37100696F7B /* CocktailStorageService.swift */; };
+		303292A32FE1C37100696F7B /* IngredientScaler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303292582FE1C37100696F7B /* IngredientScaler.swift */; };
+		303292A42FE1C37100696F7B /* OnboardingService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303292592FE1C37100696F7B /* OnboardingService.swift */; };
+		303292A52FE1C37100696F7B /* RecipeTemplateService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3032925A2FE1C37100696F7B /* RecipeTemplateService.swift */; };
+		303292A62FE1C37100696F7B /* AppTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3032925C2FE1C37100696F7B /* AppTheme.swift */; };
+		303292A72FE1C37100696F7B /* CocktailFormViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3032925E2FE1C37100696F7B /* CocktailFormViewModel.swift */; };
+		303292A82FE1C37100696F7B /* CocktailListViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3032925F2FE1C37100696F7B /* CocktailListViewModel.swift */; };
+		303292A92FE1C37100696F7B /* CocktailDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303292612FE1C37100696F7B /* CocktailDetailView.swift */; };
+		303292AA2FE1C37100696F7B /* CocktailFormView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303292632FE1C37100696F7B /* CocktailFormView.swift */; };
+		303292AB2FE1C37100696F7B /* CocktailListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303292652FE1C37100696F7B /* CocktailListView.swift */; };
+		303292AC2FE1C37100696F7B /* CollectionsListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303292672FE1C37100696F7B /* CollectionsListView.swift */; };
+		303292AD2FE1C37100696F7B /* CocktailListCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303292692FE1C37100696F7B /* CocktailListCell.swift */; };
+		303292AE2FE1C37100696F7B /* CocktailSelectionCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3032926A2FE1C37100696F7B /* CocktailSelectionCell.swift */; };
+		303292AF2FE1C37100696F7B /* CollectionListCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3032926B2FE1C37100696F7B /* CollectionListCell.swift */; };
+		303292B02FE1C37100696F7B /* IngredientListCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3032926C2FE1C37100696F7B /* IngredientListCell.swift */; };
+		303292B12FE1C37100696F7B /* StatCardCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3032926D2FE1C37100696F7B /* StatCardCell.swift */; };
+		303292B22FE1C37100696F7B /* TemplateListCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3032926E2FE1C37100696F7B /* TemplateListCell.swift */; };
+		303292B32FE1C37100696F7B /* ToolMenuCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3032926F2FE1C37100696F7B /* ToolMenuCell.swift */; };
+		303292B42FE1C37100696F7B /* CocktailThumbnailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303292712FE1C37100696F7B /* CocktailThumbnailView.swift */; };
+		303292B52FE1C37100696F7B /* EmptyStateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303292722FE1C37100696F7B /* EmptyStateView.swift */; };
+		303292B62FE1C37100696F7B /* FilterChipBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303292732FE1C37100696F7B /* FilterChipBar.swift */; };
+		303292B72FE1C37100696F7B /* NavigationCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303292742FE1C37100696F7B /* NavigationCell.swift */; };
+		303292B82FE1C37100696F7B /* SearchField.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303292752FE1C37100696F7B /* SearchField.swift */; };
+		303292B92FE1C37100696F7B /* SectionHeaderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303292762FE1C37100696F7B /* SectionHeaderView.swift */; };
+		303292BA2FE1C37100696F7B /* CocktailImageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303292782FE1C37100696F7B /* CocktailImageView.swift */; };
+		303292BB2FE1C37100696F7B /* InstructionStepsEditor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303292792FE1C37100696F7B /* InstructionStepsEditor.swift */; };
+		303292BC2FE1C37100696F7B /* InstructionStepsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3032927A2FE1C37100696F7B /* InstructionStepsView.swift */; };
+		303292BD2FE1C37100696F7B /* PortionCalculatorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3032927B2FE1C37100696F7B /* PortionCalculatorView.swift */; };
+		303292BE2FE1C37100696F7B /* StarRatingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3032927C2FE1C37100696F7B /* StarRatingView.swift */; };
+		303292BF2FE1C37100696F7B /* StrengthIndicatorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3032927D2FE1C37100696F7B /* StrengthIndicatorView.swift */; };
+		303292C02FE1C37100696F7B /* TagPickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3032927E2FE1C37100696F7B /* TagPickerView.swift */; };
+		303292C12FE1C37100696F7B /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303292802FE1C37100696F7B /* HomeView.swift */; };
+		303292C22FE1C37100696F7B /* HomeWidgetComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303292812FE1C37100696F7B /* HomeWidgetComponents.swift */; };
+		303292C32FE1C37100696F7B /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303292832FE1C37100696F7B /* OnboardingView.swift */; };
+		303292C42FE1C37100696F7B /* PantryMatchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303292852FE1C37100696F7B /* PantryMatchView.swift */; };
+		303292C52FE1C37100696F7B /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303292872FE1C37100696F7B /* SettingsView.swift */; };
+		303292C62FE1C37100696F7B /* RecipeTemplatesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303292892FE1C37100696F7B /* RecipeTemplatesView.swift */; };
+		303292C72FE1C37100696F7B /* ImportExportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3032928B2FE1C37100696F7B /* ImportExportView.swift */; };
+		303292C82FE1C37100696F7B /* ShoppingListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3032928C2FE1C37100696F7B /* ShoppingListView.swift */; };
+		303292C92FE1C37100696F7B /* StatisticsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3032928D2FE1C37100696F7B /* StatisticsView.swift */; };
+		303292CA2FE1C37100696F7B /* ToolsHubView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3032928E2FE1C37100696F7B /* ToolsHubView.swift */; };
+		303292CB2FE1C37100696F7B /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303292912FE1C37100696F7B /* AppDelegate.swift */; };
+		303292CC2FE1C37100696F7B /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303292932FE1C37100696F7B /* ContentView.swift */; };
+		303292CD2FE1C37100696F7B /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303292992FE1C37100696F7B /* SceneDelegate.swift */; };
+		303292CE2FE1C37100696F7B /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3032929A2FE1C37100696F7B /* ViewController.swift */; };
+		303292CF2FE1C37100696F7B /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 303292922FE1C37100696F7B /* Assets.xcassets */; };
+		303292D12FE1C37100696F7B /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 303292962FE1C37100696F7B /* LaunchScreen.storyboard */; };
+		303292D22FE1C37100696F7B /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 303292982FE1C37100696F7B /* Main.storyboard */; };
+/* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
 		301FDEA62FD8AD870019443E /* 181CocktailBar.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = 181CocktailBar.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		303292502FE1C37100696F7B /* AppBackup.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppBackup.swift; sourceTree = "<group>"; };
+		303292512FE1C37100696F7B /* CocktailCollection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CocktailCollection.swift; sourceTree = "<group>"; };
+		303292522FE1C37100696F7B /* CocktailModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CocktailModel.swift; sourceTree = "<group>"; };
+		303292532FE1C37100696F7B /* CocktailTag.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CocktailTag.swift; sourceTree = "<group>"; };
+		303292542FE1C37100696F7B /* InstructionStep.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InstructionStep.swift; sourceTree = "<group>"; };
+		303292552FE1C37100696F7B /* RecipeTemplate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecipeTemplate.swift; sourceTree = "<group>"; };
+		303292572FE1C37100696F7B /* CocktailStorageService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CocktailStorageService.swift; sourceTree = "<group>"; };
+		303292582FE1C37100696F7B /* IngredientScaler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IngredientScaler.swift; sourceTree = "<group>"; };
+		303292592FE1C37100696F7B /* OnboardingService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingService.swift; sourceTree = "<group>"; };
+		3032925A2FE1C37100696F7B /* RecipeTemplateService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecipeTemplateService.swift; sourceTree = "<group>"; };
+		3032925C2FE1C37100696F7B /* AppTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppTheme.swift; sourceTree = "<group>"; };
+		3032925E2FE1C37100696F7B /* CocktailFormViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CocktailFormViewModel.swift; sourceTree = "<group>"; };
+		3032925F2FE1C37100696F7B /* CocktailListViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CocktailListViewModel.swift; sourceTree = "<group>"; };
+		303292612FE1C37100696F7B /* CocktailDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CocktailDetailView.swift; sourceTree = "<group>"; };
+		303292632FE1C37100696F7B /* CocktailFormView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CocktailFormView.swift; sourceTree = "<group>"; };
+		303292652FE1C37100696F7B /* CocktailListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CocktailListView.swift; sourceTree = "<group>"; };
+		303292672FE1C37100696F7B /* CollectionsListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CollectionsListView.swift; sourceTree = "<group>"; };
+		303292692FE1C37100696F7B /* CocktailListCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CocktailListCell.swift; sourceTree = "<group>"; };
+		3032926A2FE1C37100696F7B /* CocktailSelectionCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CocktailSelectionCell.swift; sourceTree = "<group>"; };
+		3032926B2FE1C37100696F7B /* CollectionListCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CollectionListCell.swift; sourceTree = "<group>"; };
+		3032926C2FE1C37100696F7B /* IngredientListCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IngredientListCell.swift; sourceTree = "<group>"; };
+		3032926D2FE1C37100696F7B /* StatCardCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatCardCell.swift; sourceTree = "<group>"; };
+		3032926E2FE1C37100696F7B /* TemplateListCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TemplateListCell.swift; sourceTree = "<group>"; };
+		3032926F2FE1C37100696F7B /* ToolMenuCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToolMenuCell.swift; sourceTree = "<group>"; };
+		303292712FE1C37100696F7B /* CocktailThumbnailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CocktailThumbnailView.swift; sourceTree = "<group>"; };
+		303292722FE1C37100696F7B /* EmptyStateView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmptyStateView.swift; sourceTree = "<group>"; };
+		303292732FE1C37100696F7B /* FilterChipBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FilterChipBar.swift; sourceTree = "<group>"; };
+		303292742FE1C37100696F7B /* NavigationCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NavigationCell.swift; sourceTree = "<group>"; };
+		303292752FE1C37100696F7B /* SearchField.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchField.swift; sourceTree = "<group>"; };
+		303292762FE1C37100696F7B /* SectionHeaderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SectionHeaderView.swift; sourceTree = "<group>"; };
+		303292782FE1C37100696F7B /* CocktailImageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CocktailImageView.swift; sourceTree = "<group>"; };
+		303292792FE1C37100696F7B /* InstructionStepsEditor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InstructionStepsEditor.swift; sourceTree = "<group>"; };
+		3032927A2FE1C37100696F7B /* InstructionStepsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InstructionStepsView.swift; sourceTree = "<group>"; };
+		3032927B2FE1C37100696F7B /* PortionCalculatorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PortionCalculatorView.swift; sourceTree = "<group>"; };
+		3032927C2FE1C37100696F7B /* StarRatingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StarRatingView.swift; sourceTree = "<group>"; };
+		3032927D2FE1C37100696F7B /* StrengthIndicatorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StrengthIndicatorView.swift; sourceTree = "<group>"; };
+		3032927E2FE1C37100696F7B /* TagPickerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TagPickerView.swift; sourceTree = "<group>"; };
+		303292802FE1C37100696F7B /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		303292812FE1C37100696F7B /* HomeWidgetComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeWidgetComponents.swift; sourceTree = "<group>"; };
+		303292832FE1C37100696F7B /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		303292852FE1C37100696F7B /* PantryMatchView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PantryMatchView.swift; sourceTree = "<group>"; };
+		303292872FE1C37100696F7B /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		303292892FE1C37100696F7B /* RecipeTemplatesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecipeTemplatesView.swift; sourceTree = "<group>"; };
+		3032928B2FE1C37100696F7B /* ImportExportView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImportExportView.swift; sourceTree = "<group>"; };
+		3032928C2FE1C37100696F7B /* ShoppingListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShoppingListView.swift; sourceTree = "<group>"; };
+		3032928D2FE1C37100696F7B /* StatisticsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatisticsView.swift; sourceTree = "<group>"; };
+		3032928E2FE1C37100696F7B /* ToolsHubView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToolsHubView.swift; sourceTree = "<group>"; };
+		303292912FE1C37100696F7B /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		303292922FE1C37100696F7B /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		303292932FE1C37100696F7B /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		303292942FE1C37100696F7B /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		303292952FE1C37100696F7B /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		303292972FE1C37100696F7B /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		303292992FE1C37100696F7B /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		3032929A2FE1C37100696F7B /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
 		53BD869E772C61EC4EDA51ED /* Pods_181CocktailBar.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_181CocktailBar.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		C89DF90026804B50AEBFA3B1 /* Pods-181CocktailBar.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-181CocktailBar.debug.xcconfig"; path = "Target Support Files/Pods-181CocktailBar/Pods-181CocktailBar.debug.xcconfig"; sourceTree = "<group>"; };
 		F5479D8508750FA507D7D9F3 /* Pods-181CocktailBar.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-181CocktailBar.release.xcconfig"; path = "Target Support Files/Pods-181CocktailBar/Pods-181CocktailBar.release.xcconfig"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
-
-/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		301FDEE02FD8ADB10019443E /* PBXFileSystemSynchronizedBuildFileExceptionSet */ = {
-			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
-			membershipExceptions = (
-				Info.plist,
-			);
-			target = 301FDEA52FD8AD870019443E /* 181CocktailBar */;
-		};
-/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
-
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		301FDED82FD8ADB00019443E /* 181CocktailBar */ = {isa = PBXFileSystemSynchronizedRootGroup; exceptions = (301FDEE02FD8ADB10019443E /* PBXFileSystemSynchronizedBuildFileExceptionSet */, ); explicitFileTypes = {}; explicitFolders = (); path = 181CocktailBar; sourceTree = "<group>"; };
-/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		301FDEA32FD8AD870019443E /* Frameworks */ = {
@@ -49,7 +147,7 @@
 		301FDE9D2FD8AD870019443E = {
 			isa = PBXGroup;
 			children = (
-				301FDED82FD8ADB00019443E /* 181CocktailBar */,
+				3032929B2FE1C37100696F7B /* 181CocktailBar */,
 				301FDEA72FD8AD870019443E /* Products */,
 				623F0EF39B071C67583FDF1A /* Pods */,
 				21C88217696870D478EB5DE2 /* Frameworks */,
@@ -62,6 +160,212 @@
 				301FDEA62FD8AD870019443E /* 181CocktailBar.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		303292562FE1C37100696F7B /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				303292502FE1C37100696F7B /* AppBackup.swift */,
+				303292512FE1C37100696F7B /* CocktailCollection.swift */,
+				303292522FE1C37100696F7B /* CocktailModel.swift */,
+				303292532FE1C37100696F7B /* CocktailTag.swift */,
+				303292542FE1C37100696F7B /* InstructionStep.swift */,
+				303292552FE1C37100696F7B /* RecipeTemplate.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		3032925B2FE1C37100696F7B /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				303292572FE1C37100696F7B /* CocktailStorageService.swift */,
+				303292582FE1C37100696F7B /* IngredientScaler.swift */,
+				303292592FE1C37100696F7B /* OnboardingService.swift */,
+				3032925A2FE1C37100696F7B /* RecipeTemplateService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		3032925D2FE1C37100696F7B /* Theme */ = {
+			isa = PBXGroup;
+			children = (
+				3032925C2FE1C37100696F7B /* AppTheme.swift */,
+			);
+			path = Theme;
+			sourceTree = "<group>";
+		};
+		303292602FE1C37100696F7B /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				3032925E2FE1C37100696F7B /* CocktailFormViewModel.swift */,
+				3032925F2FE1C37100696F7B /* CocktailListViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		303292622FE1C37100696F7B /* CocktailDetail */ = {
+			isa = PBXGroup;
+			children = (
+				303292612FE1C37100696F7B /* CocktailDetailView.swift */,
+			);
+			path = CocktailDetail;
+			sourceTree = "<group>";
+		};
+		303292642FE1C37100696F7B /* CocktailForm */ = {
+			isa = PBXGroup;
+			children = (
+				303292632FE1C37100696F7B /* CocktailFormView.swift */,
+			);
+			path = CocktailForm;
+			sourceTree = "<group>";
+		};
+		303292662FE1C37100696F7B /* CocktailList */ = {
+			isa = PBXGroup;
+			children = (
+				303292652FE1C37100696F7B /* CocktailListView.swift */,
+			);
+			path = CocktailList;
+			sourceTree = "<group>";
+		};
+		303292682FE1C37100696F7B /* Collections */ = {
+			isa = PBXGroup;
+			children = (
+				303292672FE1C37100696F7B /* CollectionsListView.swift */,
+			);
+			path = Collections;
+			sourceTree = "<group>";
+		};
+		303292702FE1C37100696F7B /* Cells */ = {
+			isa = PBXGroup;
+			children = (
+				303292692FE1C37100696F7B /* CocktailListCell.swift */,
+				3032926A2FE1C37100696F7B /* CocktailSelectionCell.swift */,
+				3032926B2FE1C37100696F7B /* CollectionListCell.swift */,
+				3032926C2FE1C37100696F7B /* IngredientListCell.swift */,
+				3032926D2FE1C37100696F7B /* StatCardCell.swift */,
+				3032926E2FE1C37100696F7B /* TemplateListCell.swift */,
+				3032926F2FE1C37100696F7B /* ToolMenuCell.swift */,
+			);
+			path = Cells;
+			sourceTree = "<group>";
+		};
+		303292772FE1C37100696F7B /* UI */ = {
+			isa = PBXGroup;
+			children = (
+				303292712FE1C37100696F7B /* CocktailThumbnailView.swift */,
+				303292722FE1C37100696F7B /* EmptyStateView.swift */,
+				303292732FE1C37100696F7B /* FilterChipBar.swift */,
+				303292742FE1C37100696F7B /* NavigationCell.swift */,
+				303292752FE1C37100696F7B /* SearchField.swift */,
+				303292762FE1C37100696F7B /* SectionHeaderView.swift */,
+			);
+			path = UI;
+			sourceTree = "<group>";
+		};
+		3032927F2FE1C37100696F7B /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				303292702FE1C37100696F7B /* Cells */,
+				303292772FE1C37100696F7B /* UI */,
+				303292782FE1C37100696F7B /* CocktailImageView.swift */,
+				303292792FE1C37100696F7B /* InstructionStepsEditor.swift */,
+				3032927A2FE1C37100696F7B /* InstructionStepsView.swift */,
+				3032927B2FE1C37100696F7B /* PortionCalculatorView.swift */,
+				3032927C2FE1C37100696F7B /* StarRatingView.swift */,
+				3032927D2FE1C37100696F7B /* StrengthIndicatorView.swift */,
+				3032927E2FE1C37100696F7B /* TagPickerView.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		303292822FE1C37100696F7B /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				303292802FE1C37100696F7B /* HomeView.swift */,
+				303292812FE1C37100696F7B /* HomeWidgetComponents.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		303292842FE1C37100696F7B /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				303292832FE1C37100696F7B /* OnboardingView.swift */,
+			);
+			path = Onboarding;
+			sourceTree = "<group>";
+		};
+		303292862FE1C37100696F7B /* Pantry */ = {
+			isa = PBXGroup;
+			children = (
+				303292852FE1C37100696F7B /* PantryMatchView.swift */,
+			);
+			path = Pantry;
+			sourceTree = "<group>";
+		};
+		303292882FE1C37100696F7B /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				303292872FE1C37100696F7B /* SettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		3032928A2FE1C37100696F7B /* Templates */ = {
+			isa = PBXGroup;
+			children = (
+				303292892FE1C37100696F7B /* RecipeTemplatesView.swift */,
+			);
+			path = Templates;
+			sourceTree = "<group>";
+		};
+		3032928F2FE1C37100696F7B /* Tools */ = {
+			isa = PBXGroup;
+			children = (
+				3032928B2FE1C37100696F7B /* ImportExportView.swift */,
+				3032928C2FE1C37100696F7B /* ShoppingListView.swift */,
+				3032928D2FE1C37100696F7B /* StatisticsView.swift */,
+				3032928E2FE1C37100696F7B /* ToolsHubView.swift */,
+			);
+			path = Tools;
+			sourceTree = "<group>";
+		};
+		303292902FE1C37100696F7B /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				303292622FE1C37100696F7B /* CocktailDetail */,
+				303292642FE1C37100696F7B /* CocktailForm */,
+				303292662FE1C37100696F7B /* CocktailList */,
+				303292682FE1C37100696F7B /* Collections */,
+				3032927F2FE1C37100696F7B /* Components */,
+				303292822FE1C37100696F7B /* Home */,
+				303292842FE1C37100696F7B /* Onboarding */,
+				303292862FE1C37100696F7B /* Pantry */,
+				303292882FE1C37100696F7B /* Settings */,
+				3032928A2FE1C37100696F7B /* Templates */,
+				3032928F2FE1C37100696F7B /* Tools */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		3032929B2FE1C37100696F7B /* 181CocktailBar */ = {
+			isa = PBXGroup;
+			children = (
+				303292562FE1C37100696F7B /* Models */,
+				3032925B2FE1C37100696F7B /* Services */,
+				3032925D2FE1C37100696F7B /* Theme */,
+				303292602FE1C37100696F7B /* ViewModels */,
+				303292902FE1C37100696F7B /* Views */,
+				303292912FE1C37100696F7B /* AppDelegate.swift */,
+				303292922FE1C37100696F7B /* Assets.xcassets */,
+				303292932FE1C37100696F7B /* ContentView.swift */,
+				303292942FE1C37100696F7B /* Info.plist */,
+				303292962FE1C37100696F7B /* LaunchScreen.storyboard */,
+				303292982FE1C37100696F7B /* Main.storyboard */,
+				303292992FE1C37100696F7B /* SceneDelegate.swift */,
+				3032929A2FE1C37100696F7B /* ViewController.swift */,
+			);
+			path = 181CocktailBar;
 			sourceTree = "<group>";
 		};
 		623F0EF39B071C67583FDF1A /* Pods */ = {
@@ -88,9 +392,6 @@
 			buildRules = (
 			);
 			dependencies = (
-			);
-			fileSystemSynchronizedGroups = (
-				301FDED82FD8ADB00019443E /* 181CocktailBar */,
 			);
 			name = 181CocktailBar;
 			productName = 181CocktailBar;
@@ -135,6 +436,9 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				303292CF2FE1C37100696F7B /* Assets.xcassets in Resources */,
+				303292D12FE1C37100696F7B /* LaunchScreen.storyboard in Resources */,
+				303292D22FE1C37100696F7B /* Main.storyboard in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -170,10 +474,80 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				3032929C2FE1C37100696F7B /* AppBackup.swift in Sources */,
+				3032929D2FE1C37100696F7B /* CocktailCollection.swift in Sources */,
+				3032929E2FE1C37100696F7B /* CocktailModel.swift in Sources */,
+				3032929F2FE1C37100696F7B /* CocktailTag.swift in Sources */,
+				303292A02FE1C37100696F7B /* InstructionStep.swift in Sources */,
+				303292A12FE1C37100696F7B /* RecipeTemplate.swift in Sources */,
+				303292A22FE1C37100696F7B /* CocktailStorageService.swift in Sources */,
+				303292A32FE1C37100696F7B /* IngredientScaler.swift in Sources */,
+				303292A42FE1C37100696F7B /* OnboardingService.swift in Sources */,
+				303292A52FE1C37100696F7B /* RecipeTemplateService.swift in Sources */,
+				303292A62FE1C37100696F7B /* AppTheme.swift in Sources */,
+				303292A72FE1C37100696F7B /* CocktailFormViewModel.swift in Sources */,
+				303292A82FE1C37100696F7B /* CocktailListViewModel.swift in Sources */,
+				303292A92FE1C37100696F7B /* CocktailDetailView.swift in Sources */,
+				303292AA2FE1C37100696F7B /* CocktailFormView.swift in Sources */,
+				303292AB2FE1C37100696F7B /* CocktailListView.swift in Sources */,
+				303292AC2FE1C37100696F7B /* CollectionsListView.swift in Sources */,
+				303292AD2FE1C37100696F7B /* CocktailListCell.swift in Sources */,
+				303292AE2FE1C37100696F7B /* CocktailSelectionCell.swift in Sources */,
+				303292AF2FE1C37100696F7B /* CollectionListCell.swift in Sources */,
+				303292B02FE1C37100696F7B /* IngredientListCell.swift in Sources */,
+				303292B12FE1C37100696F7B /* StatCardCell.swift in Sources */,
+				303292B22FE1C37100696F7B /* TemplateListCell.swift in Sources */,
+				303292B32FE1C37100696F7B /* ToolMenuCell.swift in Sources */,
+				303292B42FE1C37100696F7B /* CocktailThumbnailView.swift in Sources */,
+				303292B52FE1C37100696F7B /* EmptyStateView.swift in Sources */,
+				303292B62FE1C37100696F7B /* FilterChipBar.swift in Sources */,
+				303292B72FE1C37100696F7B /* NavigationCell.swift in Sources */,
+				303292B82FE1C37100696F7B /* SearchField.swift in Sources */,
+				303292B92FE1C37100696F7B /* SectionHeaderView.swift in Sources */,
+				303292BA2FE1C37100696F7B /* CocktailImageView.swift in Sources */,
+				303292BB2FE1C37100696F7B /* InstructionStepsEditor.swift in Sources */,
+				303292BC2FE1C37100696F7B /* InstructionStepsView.swift in Sources */,
+				303292BD2FE1C37100696F7B /* PortionCalculatorView.swift in Sources */,
+				303292BE2FE1C37100696F7B /* StarRatingView.swift in Sources */,
+				303292BF2FE1C37100696F7B /* StrengthIndicatorView.swift in Sources */,
+				303292C02FE1C37100696F7B /* TagPickerView.swift in Sources */,
+				303292C12FE1C37100696F7B /* HomeView.swift in Sources */,
+				303292C22FE1C37100696F7B /* HomeWidgetComponents.swift in Sources */,
+				303292C32FE1C37100696F7B /* OnboardingView.swift in Sources */,
+				303292C42FE1C37100696F7B /* PantryMatchView.swift in Sources */,
+				303292C52FE1C37100696F7B /* SettingsView.swift in Sources */,
+				303292C62FE1C37100696F7B /* RecipeTemplatesView.swift in Sources */,
+				303292C72FE1C37100696F7B /* ImportExportView.swift in Sources */,
+				303292C82FE1C37100696F7B /* ShoppingListView.swift in Sources */,
+				303292C92FE1C37100696F7B /* StatisticsView.swift in Sources */,
+				303292CA2FE1C37100696F7B /* ToolsHubView.swift in Sources */,
+				303292CB2FE1C37100696F7B /* AppDelegate.swift in Sources */,
+				303292CC2FE1C37100696F7B /* ContentView.swift in Sources */,
+				303292CD2FE1C37100696F7B /* SceneDelegate.swift in Sources */,
+				303292CE2FE1C37100696F7B /* ViewController.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		303292962FE1C37100696F7B /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				303292952FE1C37100696F7B /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+		303292982FE1C37100696F7B /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				303292972FE1C37100696F7B /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
 
 /* Begin XCBuildConfiguration section */
 		301FDEBA2FD8AD870019443E /* Debug */ = {
@@ -186,6 +560,8 @@
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = 181CocktailBar/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Cocktail Architect";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Allow access to choose a photo for your cocktail.";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
@@ -197,7 +573,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "home.-81CocktailBar";
+				PRODUCT_BUNDLE_IDENTIFIER = com.iva.c0ckt71l6rch1t3ct;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
@@ -223,6 +599,8 @@
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = 181CocktailBar/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Cocktail Architect";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Allow access to choose a photo for your cocktail.";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
@@ -234,7 +612,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "home.-81CocktailBar";
+				PRODUCT_BUNDLE_IDENTIFIER = com.iva.c0ckt71l6rch1t3ct;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";

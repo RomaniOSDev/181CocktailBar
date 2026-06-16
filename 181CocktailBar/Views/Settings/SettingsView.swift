@@ -21,7 +21,7 @@ struct SettingsView: View {
                         subtitle: "How we handle your data",
                         icon: "hand.raised.fill"
                     ) {
-                        openPolicy(urlString: "https://example.com/privacy-policy")
+                        openPolicy(urlString: "https://www.termsfeed.com/live/a2dac88f-94ac-4e8d-9169-e6087fe686a5")
                     }
 
                     settingsDivider
@@ -31,7 +31,7 @@ struct SettingsView: View {
                         subtitle: "Terms and conditions of use",
                         icon: "doc.text.fill"
                     ) {
-                        openPolicy(urlString: "https://example.com/terms-of-service")
+                        openPolicy(urlString: "https://www.termsfeed.com/live/edfc04c9-1bd5-4251-bff0-442203e3c897")
                     }
                 }
                 .cardStyle(elevation: .raised)
